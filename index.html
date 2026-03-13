@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FrostFizz | The Ultimate Refreshment</title>
+    <meta name="description" content="Experience the ultimate refreshment with FrostFizz. Natural ingredients, explosive flavors, and a chill that lasts.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800;900&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <span class="logo-text">FrostFizz</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#product">Product</a></li>
+            <li><a href="#flavors">Flavors</a></li>
+            <li><a href="#ingredients">Freshness</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Light Mode">
+                <svg id="sun-icon" class="theme-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                <svg id="moon-icon" class="theme-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+            </button>
+            <a href="#cta" class="btn btn-primary nav-btn">Get Yours</a>
+        </div>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <div class="hero-sticky">
+            <canvas id="hero-canvas"></canvas>
+            <div class="overlay"></div>
+            <div class="hero-content fade-in-up">
+                <h1 class="hero-title">Unleash The <br><span class="highlight">Frost.</span></h1>
+                <p class="hero-subtitle">The ultimate refreshing cold beverage crafted to shock your senses and cool your core.</p>
+                <div class="hero-actions">
+                    <a href="#cta" class="btn btn-primary btn-large">Experience the Fizz</a>
+                    <a href="#product" class="btn btn-outline btn-large">Discover</a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span class="mouse">
+                    <span class="wheel"></span>
+                </span>
+                <p>Scroll to Chill</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Product Showcase -->
+    <section class="product-showcase" id="product">
+        <div class="container">
+            <div class="product-grid">
+                <div class="product-info reveal-left">
+                    <h2 class="section-title">Pure <span class="highlight">Chills</span>, No Compromise</h2>
+                    <p class="product-desc">Meet the sleek, ultra-premium FrostFizz can. Engineered to keep your drink ice-cold for 40% longer. Every sip delivers a crisp, electrifying burst of flavor.</p>
+                    <ul class="features-list">
+                        <li><span class="icon">❄️</span> 100% Chiseled Ice Filtration</li>
+                        <li><span class="icon">⚡</span> Zero Artificial Sugars</li>
+                        <li><span class="icon">🌊</span> Essential Electrolytes</li>
+                    </ul>
+                </div>
+                <!-- Parallax Product Image Wrapper -->
+                <div class="product-image-wrapper reveal-right">
+                    <div class="can-glow"></div>
+                    <img src="assets/product_bottle.png" alt="FrostFizz Cold Beverage Can" class="product-img">
+                    <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?q=80&w=600&auto=format&fit=crop" alt="Water splash component" class="splash-element front-splash">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Flavors Section -->
+    <section class="flavors" id="flavors">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <h2 class="section-title">Explosive <span class="highlight">Flavors</span></h2>
+                <p>Find your pulse. Pick your chill.</p>
+            </div>
+            <div class="flavors-grid">
+                <div class="flavor-card reveal-up" style="--delay: 0.1s">
+                    <div class="flavor-img-box">
+                        <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?q=80&w=800&auto=format&fit=crop" alt="Arctic Citrus">
+                    </div>
+                    <h3 class="flavor-name">Arctic Citrus</h3>
+                    <p class="flavor-notes">Zesty lemon, lime, and a punch of glacial mint.</p>
+                </div>
+                <div class="flavor-card reveal-up" style="--delay: 0.2s">
+                    <div class="flavor-img-box">
+                        <img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?q=80&w=800&auto=format&fit=crop" alt="Berry Blizzard">
+                    </div>
+                    <h3 class="flavor-name">Berry Blizzard</h3>
+                    <p class="flavor-notes">Wild iced berries colliding with sparkling spring water.</p>
+                </div>
+                <div class="flavor-card reveal-up" style="--delay: 0.3s">
+                    <div class="flavor-img-box">
+                        <img src="https://images.unsplash.com/photo-1543362906-acfc16c68e1d?q=80&w=800&auto=format&fit=crop" alt="Tropical Freeze">
+                    </div>
+                    <h3 class="flavor-name">Tropical Freeze</h3>
+                    <p class="flavor-notes">Iced mango and passionfruit for a sweet escape.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ingredients/Freshness Section -->
+    <section class="ingredients" id="ingredients">
+        <div class="ingredients-bg">
+            <img src="https://images.unsplash.com/photo-1543362906-acfc16c68e1d?q=80&w=1920&auto=format&fit=crop" alt="Fresh Fruits">
+            <div class="ingredients-overlay"></div>
+        </div>
+        <div class="container relative">
+            <div class="ingredients-content reveal-left">
+                <h2 class="section-title text-light">Nature's <br><span class="highlight-alt">Raw Energy</span></h2>
+                <div class="ingredient-items">
+                    <div class="ing-item">
+                        <div class="ing-number">01</div>
+                        <div>
+                            <h4>Real Fruit Extracts</h4>
+                            <p>Sourced from organic farms and cold-pressed to retain maximum vibrancy.</p>
+                        </div>
+                    </div>
+                    <div class="ing-item">
+                        <div class="ing-number">02</div>
+                        <div>
+                            <h4>Glacial Spring Water</h4>
+                            <p>Naturally alkaline water offering the crispest, smoothest taste.</p>
+                        </div>
+                    </div>
+                    <div class="ing-item">
+                        <div class="ing-number">03</div>
+                        <div>
+                            <h4>Natural Caffeine</h4>
+                            <p>Derived from green tea for a clean lift without the jittery crash.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container-fluid">
+            <div class="section-header text-center reveal-up">
+                <h2 class="section-title">The <span class="highlight">FrostFizz</span> Lifestyle</h2>
+            </div>
+            <div class="gallery-wrapper">
+                <div class="gallery-item reveal-zoom">
+                    <img src="https://images.unsplash.com/photo-1588636531952-45e3edc6bdf6?q=80&w=800&auto=format&fit=crop" alt="Drink Life 1">
+                </div>
+                <div class="gallery-item reveal-zoom" style="--delay: 0.1s">
+                    <img src="https://images.unsplash.com/photo-1563227812-0ea4c22e6cc8?q=80&w=800&auto=format&fit=crop" alt="Drink Life 2">
+                </div>
+                <div class="gallery-item reveal-zoom" style="--delay: 0.2s">
+                    <img src="https://images.unsplash.com/photo-1556881286-fc6915169721?q=80&w=800&auto=format&fit=crop" alt="Drink Life 3">
+                </div>
+                <div class="gallery-item reveal-zoom" style="--delay: 0.3s">
+                    <img src="https://images.unsplash.com/photo-1595981267035-7b04d84b4f1e?q=80&w=800&auto=format&fit=crop" alt="Drink Life 4">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call To Action -->
+    <section class="cta" id="cta">
+        <div class="container">
+            <div class="cta-box reveal-up">
+                <h2 class="cta-title">Ready for the Deep Chill?</h2>
+                <p class="cta-desc">Be the first to taste the revolution. Claim your 6-pack trial today and feel the rush completely free.</p>
+                <form class="cta-form" onsubmit="event.preventDefault();">
+                    <div class="input-group">
+                        <input type="email" placeholder="Enter your email to claim..." required>
+                        <button type="submit" class="btn btn-primary cta-submit">Claim Offer</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>FrostFizz</h3>
+                    <p>Ice cold perfection, delivered.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#">IG</a>
+                        <a href="#">TW</a>
+                        <a href="#">TK</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 FrostFizz Beverages. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
